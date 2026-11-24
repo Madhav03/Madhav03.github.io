@@ -1,24 +1,31 @@
-# Madhav Baliga portfolio — static GitHub Pages site
+# Madhav Baliga — Executive Portfolio
 
-## Preview
-Open `index.html` in your browser.
+Publication-ready static website for GitHub Pages.
 
-## Publish to GitHub Pages
-1. Create a public repository named `Madhav03.github.io` in the `Madhav03` GitHub account, **if one does not already exist**. If it already exists, inspect and back it up before changing anything.
-2. Upload `index.html` to the repository root.
-3. In repository Settings → Pages, choose Deploy from a branch, select the main branch and `/ (root)`.
-4. Visit `https://madhav03.github.io/` after GitHub Pages publishes.
+## Site files
+- `index.html` — complete responsive website (no build process)
+- `assets/madhav-baliga.jpg` — professional portrait
+- `assets/favicon.svg` — favicon
+- `Madhav_Baliga_Executive_Resume.pdf` — generic executive resume
+- `.nojekyll`, `robots.txt`, `sitemap.xml` — static hosting/search files
 
-Alternatively, host the file in any GitHub Pages repository and use that repository's Pages URL.
+## Publish to your **existing** GitHub repository
+Repository: https://github.com/Madhav03/Madhav03.github.io
+Expected site: https://madhav03.github.io/
 
-## Before promoting the site
-- Replace the LinkedIn **search** link with your verified direct LinkedIn profile URL.
-- Add a preferred professional email and contact mechanism if desired.
-- Confirm any public claims and employers' permitted reference policies.
-- When Yukthi Excel Edition has passed validation and can be purchased, update its current "in development" label and add the actual checkout link.
+1. Open your existing repository above.
+2. Back up or keep the older version in Git history (GitHub already records file versions).
+3. From repository root, use **Add file → Upload files** and upload all items in this folder, preserving the `assets/` folder. To replace the existing `index.html`, delete or edit the old one first if GitHub's uploader does not permit overwrite; do not change any of your other project repositories.
+4. Commit to the `main` branch.
+5. Open **Settings → Pages**, set **Deploy from a branch**, choose `main` and `/(root)`.
+6. Visit https://madhav03.github.io/ and test the portrait, resume, menus, anchor navigation, LinkedIn links, and mobile view.
 
-The site uses no trackers, external font services, or data-collection forms.
+The site needs no npm, frameworks, runtime backend, analytics, or external tracking scripts.
 
-## Editorial choices
-- Blog link: https://theledgerofbigideas.blogspot.com/ (published title: Compound Horizons).
-- GitHub repositories are **not** publicly linked from the portfolio; source/project links are available on request.
+## Editorial safeguards
+- Confirm public-safe status of all employer-specific performance descriptions before wider promotion.
+- LinkedIn recommendation excerpts are attributed to the people who wrote them; check any permissions or policy requirements for reuse.
+- Yukthi is linked as a **demo only**. Do not upload real financial data.
+- Do not upload ECIS originals, appraisal files, employment or separation agreements to this public repository.
+
+To update your resume later, replace the PDF with the same filename.
