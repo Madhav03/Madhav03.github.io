@@ -1,31 +1,15 @@
-# Madhav Baliga — Executive Portfolio
+# Madhav Baliga — Executive Portfolio (Spotlight update)
 
-Publication-ready static website for GitHub Pages.
+## What changed
+- Main navigation and section order: Expertise → Selected Impact (Breadth) → Spotlight (Depth) → About → Skills → Recommendations → Journey → Ideas & Projects → Resume.
+- **Spotlight** replaces the public label **Flagship Work**. The `#flagship` anchor is retained for backward compatibility.
+- Supplementary *How I Work* follows About and the leadership note follows Recommendations.
+- Corrects portrait and favicon paths for root-level GitHub Pages uploads.
 
-## Site files
-- `index.html` — complete responsive website (no build process)
-- `assets/madhav-baliga.jpg` — professional portrait
-- `assets/favicon.svg` — favicon
-- `Madhav_Baliga_Executive_Resume.pdf` — generic executive resume
-- `.nojekyll`, `robots.txt`, `sitemap.xml` — static hosting/search files
+## Updating GitHub
+1. Open https://github.com/Madhav03/Madhav03.github.io
+2. Select Add file → Upload files. Drag all root-level files from this extracted folder to the upload screen (not the outer folder).
+3. The new `index.html` will replace the old file. Commit directly to `main`.
+4. Open https://madhav03.github.io/ and hard-refresh (Ctrl+Shift+R) after the deploy.
 
-## Publish to your **existing** GitHub repository
-Repository: https://github.com/Madhav03/Madhav03.github.io
-Expected site: https://madhav03.github.io/
-
-1. Open your existing repository above.
-2. Back up or keep the older version in Git history (GitHub already records file versions).
-3. From repository root, use **Add file → Upload files** and upload all items in this folder, preserving the `assets/` folder. To replace the existing `index.html`, delete or edit the old one first if GitHub's uploader does not permit overwrite; do not change any of your other project repositories.
-4. Commit to the `main` branch.
-5. Open **Settings → Pages**, set **Deploy from a branch**, choose `main` and `/(root)`.
-6. Visit https://madhav03.github.io/ and test the portrait, resume, menus, anchor navigation, LinkedIn links, and mobile view.
-
-The site needs no npm, frameworks, runtime backend, analytics, or external tracking scripts.
-
-## Editorial safeguards
-- Confirm public-safe status of all employer-specific performance descriptions before wider promotion.
-- LinkedIn recommendation excerpts are attributed to the people who wrote them; check any permissions or policy requirements for reuse.
-- Yukthi is linked as a **demo only**. Do not upload real financial data.
-- Do not upload ECIS originals, appraisal files, employment or separation agreements to this public repository.
-
-To update your resume later, replace the PDF with the same filename.
+No analytics, forms or server are required.
